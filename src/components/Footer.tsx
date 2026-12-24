@@ -66,8 +66,25 @@ export const Footer = () => {
 
                 {/* Copyright */}
                 <Box sx={{ borderTop: '1px solid rgba(255,255,255,0.1)', mt: { xs: 4, md: 8 }, pt: 4, textAlign: 'center' }}>
-                    <Typography variant="caption" color="grey.600">
+                    <Typography variant="caption" color="grey.600" sx={{ display: 'block' }}>
                         © {new Date().getFullYear()} Leilane Andreia Clinic Studio. Todos os direitos reservados.
+                    </Typography>
+                    <Typography variant="caption" color="grey.600" sx={{ display: 'block', mt: 1 }}>
+                        Desenvolvido por{' '}
+                        <Box
+                            component="a"
+                            href="https://richardgomes.com.br"
+                            target="_blank"
+                            rel="noopener"
+                            sx={{
+                                color: 'inherit',
+                                textDecoration: 'none',
+                                transition: 'color 0.2s',
+                                '&:hover': { color: 'grey.300', textDecoration: 'underline' },
+                            }}
+                        >
+                            Richard Gomes
+                        </Box>
                     </Typography>
                 </Box>
 

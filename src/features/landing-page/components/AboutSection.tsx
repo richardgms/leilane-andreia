@@ -90,7 +90,7 @@ export const AboutSection = () => {
                                 textAlign: { xs: 'center', md: 'left' }
                             }}
                         >
-                            "Transformar vidas através do <span style={{ color: '#D4AF37' }}>autocuidado</span>."
+                            &quot;Transformar vidas através do <span style={{ color: '#D4AF37' }}>autocuidado</span>.&quot;
                         </Typography>
 
                         <Typography

@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Box, Fab, Tooltip, Zoom } from '@mui/material';
+import { Box, Fab, Tooltip } from '@mui/material';
 import WhatsAppIcon from '@mui/icons-material/WhatsApp';
 import { motion } from 'framer-motion';
 

@@ -5,21 +5,23 @@ import { WhatsAppFloatingButton } from '@/components/ui/WhatsAppFloatingButton';
 import './globals.css';
 
 import { JsonLd } from '@/components/JsonLd';
+import { SITE_URL } from '@/config/site';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: 'Leilane Andreia | Estética Avançada e Sobrancelhas em Santa Rita - PB',
   description: 'Clinic Studio especializada em Estética Facial, Corporal, Epilação e Sobrancelhas. Agende sua avaliação e realce sua beleza com atendimento humanizado.',
   keywords: ['Estética', 'Sobrancelhas', 'Epilação', 'Limpeza de Pele', 'Santa Rita', 'Paraíba', 'Beleza', 'Clinic Studio'],
   openGraph: {
     title: 'Leilane Andreia | Estética Avançada e Sobrancelhas',
     description: 'Realce sua beleza com nossos tratamentos estéticos personalizados. Agende sua avaliação!',
-    url: 'https://leilaneandrea.com.br', // Placeholder
+    url: SITE_URL,
     siteName: 'Leilane Andreia Clinic Studio',
     images: [
       {
         url: '/images/logocomfundoredondo.webp',
-        width: 800,
-        height: 600,
+        width: 1024,
+        height: 1024,
         alt: 'Leilane Andreia Clinic Studio Logo',
       },
     ],

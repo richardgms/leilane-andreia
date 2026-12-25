@@ -3,7 +3,6 @@
 import React from 'react';
 import { Box, Container, Grid, Typography, IconButton } from '@mui/material';
 import { Instagram, MapPin, Phone } from 'lucide-react';
-import Link from 'next/link';
 
 export const Footer = () => {
     return (

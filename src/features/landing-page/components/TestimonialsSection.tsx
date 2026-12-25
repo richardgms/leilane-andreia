@@ -110,7 +110,7 @@ export const TestimonialsSection = () => {
                                             flexGrow: 1
                                         }}
                                     >
-                                        "{item.text}"
+                                        &quot;{item.text}&quot;
                                     </Typography>
 
                                     <Box sx={{ mt: 'auto' }}>

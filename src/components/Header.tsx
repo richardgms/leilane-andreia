@@ -1,8 +1,8 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { AppBar, Box, Container, IconButton, Toolbar, Typography, useScrollTrigger, Slide, Drawer, List, ListItem, ListItemButton, ListItemText } from '@mui/material';
-import { Menu as MenuIcon, X, ChevronDown } from 'lucide-react';
+import { Menu as MenuIcon } from 'lucide-react';
 import Image from 'next/image';
 import { CustomButton } from '@/components/ui/CustomButton';
 

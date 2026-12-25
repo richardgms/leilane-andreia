@@ -1,11 +1,12 @@
 import { WithContext, BeautySalon } from 'schema-dts';
+import { SITE_URL } from '@/config/site';
 
 export const JsonLd = () => {
     const jsonLd: WithContext<BeautySalon> = {
         '@context': 'https://schema.org',
         '@type': 'BeautySalon',
         name: 'Leilane Andreia Clinic Studio',
-        image: 'https://leilaneandrea.com.br/images/logocomfundoredondo.webp', // Placeholder domain
+        image: `${SITE_URL}/images/logocomfundoredondo.webp`,
         description: 'Especialista em Estética, Beleza e Epilação Humanizada com atendimento personalizado em Santa Rita - PB.',
         address: {
             '@type': 'PostalAddress',

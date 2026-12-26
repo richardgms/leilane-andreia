@@ -19,10 +19,10 @@ export const metadata: Metadata = {
     siteName: 'Leilane Andreia Clinic Studio',
     images: [
       {
-        url: '/images/logocomfundoredondo.webp',
-        width: 1024,
-        height: 1024,
-        alt: 'Leilane Andreia Clinic Studio Logo',
+        url: '/images/compartilhamento.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Leilane Andreia sorrindo, ao lado da logo do Clinic Studio e do texto: Estética, sobrancelhas e epilação humanizada, Santa Rita - PB',
       },
     ],
     locale: 'pt_BR',

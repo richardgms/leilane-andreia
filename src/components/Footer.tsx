@@ -12,7 +12,7 @@ export const Footer = () => {
 
                     {/* Brand & Info */}
                     <Grid size={{ xs: 12, md: 4 }}>
-                        <Typography variant="h4" sx={{ color: 'white', mb: 2, fontFamily: 'serif' }}>
+                        <Typography variant="h4" sx={{ color: 'white', mb: 2 }}>
                             LA Clinic Studio
                         </Typography>
                         <Typography variant="body2" sx={{ color: 'grey.400', mb: 3 }}>
